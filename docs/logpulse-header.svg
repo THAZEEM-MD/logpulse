@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="logpulse terminal banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b35"/>
+      <stop offset="50%" stop-color="#f7931e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Terminal Window -->
+  <rect x="4" y="4" width="892" height="252" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Top Title Bar -->
+  <path d="M18 4 H882 A14 14 0 0 1 896 18 V42 H4 V18 A14 14 0 0 1 18 4 Z" fill="#1c2128"/>
+  <line x1="4" y1="42" x2="896" y2="42" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Window Control Dots -->
+  <circle cx="28" cy="23" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="23" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="23" r="6" fill="#27c93f"/>
+  <text x="450" y="27" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    logpulse — rust · rayon · simd · streaming cli
+  </text>
+
+  <!-- Accent Pulse Bar -->
+  <rect x="34" y="64" width="6" height="62" rx="3" fill="url(#accent)"/>
+
+  <!-- Main Title & Tagline -->
+  <text x="54" y="96" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="34" font-weight="700" letter-spacing="1">
+    logpulse
+  </text>
+  <text x="234" y="95" fill="#f7931e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">
+    v0.2.0
+  </text>
+  <text x="54" y="122" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
+    Blazing-fast, low-memory Rust CLI for searching massive .log, .csv, and .gz files across all CPU cores
+  </text>
+
+  <!-- Terminal Output Preview -->
+  <rect x="34" y="144" width="832" height="92" rx="8" fill="#090c10" stroke="#21262d" stroke-width="1"/>
+  <text x="52" y="168" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    $ logpulse -f server.log.gz -q "status=(500|502)" -r -n -C 2 -o errors.log
+  </text>
+  <text x="52" y="191" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    logpulse finished!   lines: 100,000   matches: 16,774   output: errors.log
+  </text>
+  <text x="52" y="214" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    speed: 392.1 MB/s    time: 0.021s     ram: O(batch_size) constant streaming
+  </text>
+</svg>

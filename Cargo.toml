@@ -1,0 +1,13 @@
+[package]
+name = "logpulse"
+version = "0.2.0"
+edition = "2021"
+description = "A fast, memory-safe CLI tool for searching large log and CSV files."
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"
+memchr = "2"
+rayon = "1"
+regex = "1"

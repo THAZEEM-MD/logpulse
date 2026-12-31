@@ -1,0 +1,4 @@
+/target/
+test.log
+output.txt
+*.log
